@@ -1,2 +1,5 @@
 # DDDFinance
-An example of project with Spring Boot using DDD and TDD approaches
+
+This is a project whose sole purpose is training and practice topics covered by DDD.
+There will be side notes under docs folder, that covers antipatterns, gotchas, best practices and other questions
+that raised to myself while implementing features.
